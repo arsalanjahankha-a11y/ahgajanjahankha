@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://arsalanjahankha-a11y.github.io/ahgajanjahankha/sitemap.xml
